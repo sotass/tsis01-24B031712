@@ -1,0 +1,13 @@
+URL: https://batzhan.nfy.fyi
+Commit: v1.0
+Test credentials: not required (the site has no login; has_auth = false)
+Pages to check:
+- https://batzhan.nfy.fyi/ (main page, sections intro, education, subjects, activities, projects, plans, contact, privacy)
+- https://batzhan.nfy.fyi/reading.html (reading list with covers)
+- https://batzhan.nfy.fyi/this-page-does-not-exist (custom 404)
+Languages: KK / RU / EN buttons in the top bar (data-testid lang-kk, lang-ru, lang-en); the choice is remembered.
+Known limitations:
+- The contact form cannot send email from the server (InfinityFree free plan blocks mail()); it opens the visitor's email app with a prefilled message.
+- The contact email address is visible in the page source and to anyone who uses the form.
+- InfinityFree's anti-bot check sets a technical __test cookie and redirects the first request (?i=1); tools that do not run JavaScript cannot load the site.
+- The InfinityFree File Manager re-encodes uploaded images, so the Reading page is about 1 MB.

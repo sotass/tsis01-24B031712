@@ -1,0 +1,5 @@
+Repository: https://github.com/sotass/tsis01-24B031712
+Vibe platform project: https://github.com/sotass/tsis01-24B031712
+Vibe platform: Claude Code (Claude desktop app, model Claude Opus 5.5). Claude Code has no public project page, so the repository is the project link.
+Release tag: v1.0
+Source of the website: src/ (plain HTML, CSS and JavaScript, no build step)
