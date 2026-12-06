@@ -16,6 +16,6 @@
   "known_limitations": [
     "The contact form cannot send email from the server (InfinityFree free plan blocks mail()); it opens the visitor's email app with a prefilled message.",
     "The contact email address is visible in the page source and to anyone who uses the form.",
-    "Free InfinityFree hosting can be slow or briefly unavailable and shows a browser check on the first visit."
+    "Free InfinityFree hosting can be slow or briefly unavailable. Its anti-bot check sets a technical __test cookie and redirects the first request (?i=1), so tools that do not run JavaScript cannot load the site."
   ]
 }

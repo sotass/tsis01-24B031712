@@ -117,7 +117,7 @@
         if (!entry.isIntersecting) return;
         for (var id in map) map[id].removeAttribute("aria-current");
         var link = map[entry.target.id];
-        if (link) link.setAttribute("aria-current", "true");
+        if (link) link.setAttribute("aria-current", "location"); // "location" = the current part of this page
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
 
@@ -264,14 +264,14 @@
         art.setAttribute("role", "img");
         art.setAttribute("aria-label", book.title + (book.author ? " — " + book.author : ""));
         art.style.setProperty("--hue", String((index * 47) % 360));
-        var t = document.createElement("span");
-        t.className = "cover__title";
-        t.textContent = book.title;
-        var a = document.createElement("span");
-        a.className = "cover__author";
-        a.textContent = book.author || "";
-        art.appendChild(t);
-        art.appendChild(a);
+        var artTitle = document.createElement("span");
+        artTitle.className = "cover__title";
+        artTitle.textContent = book.title;
+        var artAuthor = document.createElement("span");
+        artAuthor.className = "cover__author";
+        artAuthor.textContent = book.author || "";
+        art.appendChild(artTitle);
+        art.appendChild(artAuthor);
         cover.appendChild(art);
       }
       grid.appendChild(cover);
@@ -288,6 +288,7 @@
 
   /* ---------- start ---------- */
 
+  document.documentElement.classList.add("js"); // CSS hides the mobile links only when JavaScript runs
   renderBooks();
   initLang();
   initMenu();

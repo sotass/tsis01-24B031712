@@ -107,16 +107,19 @@ sup { color: var(--accent); font-size: .65em; margin-left: .15em; }
 .nav-open .menu-btn__bars::before { transform: translateY(5px) rotate(45deg); }
 .nav-open .menu-btn__bars::after { transform: translateY(-5px) rotate(-45deg); }
 
-.nav { display: none; max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 1rem; }
-.nav-open .nav { display: block; }
+/* Without JavaScript the links stay visible; with it they hide behind the menu button on small screens */
+.nav { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 1rem; }
+.js .nav { display: none; }
+.js .nav-open .nav { display: block; }
+html:not(.js) .menu-btn { display: none; }
 .nav__list { display: grid; gap: .1rem; }
 .nav a {
   display: block; padding: .5rem 0;
   font: .8rem var(--font-mono); text-transform: uppercase; letter-spacing: .1em;
   color: var(--muted); text-decoration: none;
 }
-.nav a:hover, .nav a[aria-current="true"] { color: var(--ink); }
-.nav a[aria-current="true"]::before { content: "● "; color: var(--accent); }
+.nav a:hover, .nav a[aria-current="location"] { color: var(--ink); }
+.nav a[aria-current="location"]::before { content: "● "; color: var(--accent); }
 
 .close-link {
   flex: none; display: inline-grid; place-items: center; width: 2.4rem; height: 2.4rem;
@@ -281,7 +284,7 @@ sup { color: var(--accent); font-size: .65em; margin-left: .15em; }
   .lang { justify-self: end; }
   .intro-grid { grid-template-columns: var(--cols); row-gap: 0; }
   .intro-about { grid-column: 1; padding-right: 2rem; }
-  .nav { display: block; padding-bottom: .8rem; }
+  .nav, .js .nav { display: block; padding-bottom: .8rem; }
   .nav__list { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; }
   .nav a { padding: .2rem 0; font-size: .72rem; }
   .block { scroll-margin-top: 7rem; }
