@@ -65,7 +65,7 @@ See [diagrams/sequence_language.mmd](diagrams/sequence_language.mmd).
 
 ## Storage
 
-- No server-side storage, database or cookies.
+- No server-side storage or database. The site sets no cookies; InfinityFree adds its own technical `__test` anti-bot cookie, which the privacy section mentions.
 - `localStorage` keeps one value: the selected language (`kk`, `ru` or `en`). If storage is blocked,
   the site still works and falls back to English.
 - The contact form stores nothing; it builds a `mailto:` link.

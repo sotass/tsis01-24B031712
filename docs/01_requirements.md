@@ -49,7 +49,7 @@ It is hosted on an InfinityFree free subdomain over HTTPS.
 
 - No authentication or private area (`has_auth: false`).
 - No database, CMS or server-side code.
-- No analytics, cookies or third-party trackers.
+- No analytics, advertising cookies or third-party trackers (the hosting's own technical `__test` cookie is the only cookie, see 04_testing.md).
 - No phone number, home address, grades, documents or private photos.
 - No paid domain or hosting.
 
