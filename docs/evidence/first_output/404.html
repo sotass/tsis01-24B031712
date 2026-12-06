@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta name="robots" content="noindex">
+  <title data-i18n="meta.title404">Page not found | Batzhan Alisher</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <div class="layout">
+    <header class="sidebar">
+      <div class="sidebar__top">
+        <a class="brand" href="/">
+          <img class="brand__avatar" src="/img/avatar.svg" width="56" height="56" alt="Initials BA" data-i18n-attr="alt:img.avatarAlt">
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="name">Batzhan Alisher</span>
+            <span class="brand__role" data-i18n="role">IS student · KBTU</span>
+          </span>
+        </a>
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+          <button type="button" class="lang__btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false" lang="kk" title="Қазақша">KK</button>
+          <button type="button" class="lang__btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false" lang="ru" title="Русский">RU</button>
+          <button type="button" class="lang__btn" data-lang="en" data-testid="lang-en" aria-pressed="true" lang="en" title="English">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="content" tabindex="-1">
+      <section class="notfound" aria-labelledby="nf-title">
+        <p class="notfound__code" aria-hidden="true">404</p>
+        <h1 id="nf-title" data-i18n="nf.title">Page not found</h1>
+        <p class="lead" data-i18n="nf.text">The page you are looking for does not exist or has been moved.</p>
+        <p><a class="btn btn--primary" href="/" data-i18n="nf.home">Back to the home page</a></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/i18n.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

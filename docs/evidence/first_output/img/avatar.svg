@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-label="BA">
+  <circle cx="44" cy="44" r="44" fill="#b23c0e"/>
+  <circle cx="44" cy="44" r="36" fill="none" stroke="#f6f3ee" stroke-width="2" stroke-dasharray="6 5" opacity=".6"/>
+  <text x="44" y="53" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#fffdf9">BA</text>
+</svg>

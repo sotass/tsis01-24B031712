@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title data-i18n="meta.title">Batzhan Alisher: Information Systems student at KBTU</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Personal website of Batzhan Alisher, a third-year Information Systems student at KBTU who wants to become a software engineer.">
+  <meta name="theme-color" content="#f6f3ee">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <div class="layout">
+    <header class="sidebar">
+      <div class="sidebar__top">
+        <a class="brand" href="#intro">
+          <img class="brand__avatar" src="img/avatar.svg" width="56" height="56" alt="Initials BA" data-i18n-attr="alt:img.avatarAlt">
+          <span class="brand__text">
+            <span class="brand__name" data-i18n="name">Batzhan Alisher</span>
+            <span class="brand__role" data-i18n="role">IS student · KBTU</span>
+          </span>
+        </a>
+
+        <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+          <button type="button" class="lang__btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false" lang="kk" title="Қазақша">KK</button>
+          <button type="button" class="lang__btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false" lang="ru" title="Русский">RU</button>
+          <button type="button" class="lang__btn" data-lang="en" data-testid="lang-en" aria-pressed="true" lang="en" title="English">EN</button>
+        </div>
+
+        <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-btn__bars" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="nav.menu">Menu</span>
+        </button>
+      </div>
+
+      <nav id="site-nav" class="nav" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+        <ol class="nav__list">
+          <li><a href="#intro"><span class="nav__num">01</span><span data-i18n="nav.intro">About</span></a></li>
+          <li><a href="#education"><span class="nav__num">02</span><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="#subjects"><span class="nav__num">03</span><span data-i18n="nav.subjects">Subjects</span></a></li>
+          <li><a href="#activities"><span class="nav__num">04</span><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="#projects"><span class="nav__num">05</span><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="#plans"><span class="nav__num">06</span><span data-i18n="nav.plans">Plans</span></a></li>
+          <li><a href="#contact"><span class="nav__num">07</span><span data-i18n="nav.contact">Contact</span></a></li>
+          <li><a href="#privacy"><span class="nav__num">08</span><span data-i18n="nav.privacy">Privacy</span></a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <main id="main" class="content" tabindex="-1">
+
+      <section id="intro" class="section section--intro" data-section="intro" aria-labelledby="intro-title">
+        <p class="eyebrow" data-i18n="intro.eyebrow">Information Systems · KBTU · 3rd year</p>
+        <h1 id="intro-title" class="intro__title" data-i18n="name">Batzhan Alisher</h1>
+        <p class="lead" data-i18n="intro.lead">I am a third-year Information Systems student at Kazakh-British Technical University. I am working towards becoming a software engineer, one step, one commit and one kilometre at a time.</p>
+        <div class="intro__actions">
+          <a class="btn btn--primary" href="#contact" data-i18n="intro.ctaContact">Get in touch</a>
+          <a class="btn" href="https://github.com/sotass" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+
+      <section id="education" class="section reveal" data-section="education" aria-labelledby="education-title">
+        <p class="section__num">02</p>
+        <h2 id="education-title" data-i18n="education.title">Education</h2>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <p class="timeline__date" data-i18n="education.kbtu.date">2024 – present</p>
+            <h3 class="timeline__title" data-i18n="education.kbtu.name">Kazakh-British Technical University (KBTU)</h3>
+            <p data-i18n="education.kbtu.school">School of Information Technology and Engineering</p>
+            <p class="muted" data-i18n="education.kbtu.major">Bachelor's programme: Information Systems, 3rd year</p>
+          </li>
+          <li class="timeline__item">
+            <p class="timeline__date" data-i18n="education.school.date">until 2024</p>
+            <h3 class="timeline__title" data-i18n="education.school.name">Secondary School No. 13</h3>
+            <p class="muted" data-i18n="education.school.note">Graduated in 2024</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="subjects" class="section reveal" data-section="subjects" aria-labelledby="subjects-title">
+        <p class="section__num">03</p>
+        <h2 id="subjects-title" data-i18n="subjects.title">Completed subjects</h2>
+        <p class="muted" data-i18n="subjects.intro">Core courses I have taken at university.</p>
+        <ul class="subjects">
+          <li><h3 data-i18n="subjects.s1.name">Programming Principles</h3><p data-i18n="subjects.s1.desc">Programming fundamentals: variables, conditions, loops, functions and basic data structures.</p></li>
+          <li><h3 data-i18n="subjects.s2.name">Object-Oriented Programming</h3><p data-i18n="subjects.s2.desc">Classes, inheritance, encapsulation and the design of small applications.</p></li>
+          <li><h3 data-i18n="subjects.s3.name">Algorithms and Data Structures</h3><p data-i18n="subjects.s3.desc">Sorting, searching, trees, graphs and complexity analysis.</p></li>
+          <li><h3 data-i18n="subjects.s4.name">Databases</h3><p data-i18n="subjects.s4.desc">Relational modelling, SQL queries and normalisation.</p></li>
+          <li><h3 data-i18n="subjects.s5.name">Web Development</h3><p data-i18n="subjects.s5.desc">HTML, CSS, JavaScript and building web applications.</p></li>
+          <li><h3 data-i18n="subjects.s6.name">Discrete Mathematics</h3><p data-i18n="subjects.s6.desc">Logic, sets, combinatorics and graphs for computer science.</p></li>
+          <li><h3 data-i18n="subjects.s7.name">Calculus</h3><p data-i18n="subjects.s7.desc">Limits, derivatives and integrals.</p></li>
+          <li><h3 data-i18n="subjects.s8.name">Software Engineering (in progress)</h3><p data-i18n="subjects.s8.desc">Requirements, design, testing and deployment. This website is my project for the course.</p></li>
+        </ul>
+      </section>
+
+      <section id="activities" class="section reveal" data-section="activities" aria-labelledby="activities-title">
+        <p class="section__num">04</p>
+        <h2 id="activities-title" data-i18n="activities.title">Hobbies and activities</h2>
+
+        <h3 class="subhead" data-i18n="activities.hobbiesTitle">Hobbies</h3>
+        <ul class="cards">
+          <li class="card">
+            <img class="card__icon" src="img/icon-run.svg" width="40" height="40" alt="" aria-hidden="true">
+            <h4 data-i18n="activities.run.name">Running</h4>
+            <p data-i18n="activities.run.desc">I run regularly. It clears my head and teaches patience.</p>
+          </li>
+          <li class="card">
+            <img class="card__icon" src="img/icon-book.svg" width="40" height="40" alt="" aria-hidden="true">
+            <h4 data-i18n="activities.read.name">Reading</h4>
+            <p data-i18n="activities.read.desc">I like reading books and finding new ideas and points of view.</p>
+          </li>
+          <li class="card">
+            <img class="card__icon" src="img/icon-bar.svg" width="40" height="40" alt="" aria-hidden="true">
+            <h4 data-i18n="activities.cal.name">Calisthenics</h4>
+            <p data-i18n="activities.cal.desc">Bodyweight training: pull-ups, push-ups and dips. Progress comes from consistency.</p>
+          </li>
+        </ul>
+
+        <div class="two-col">
+          <div>
+            <h3 class="subhead" data-i18n="activities.achTitle">Achievements</h3>
+            <ul class="ticks">
+              <li data-i18n="activities.ach1">Graduated from Secondary School No. 13 and was admitted to KBTU (2024).</li>
+              <li data-i18n="activities.ach2">Designed, built and deployed this trilingual website on my own (2026).</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead" data-i18n="activities.extraTitle">Extracurricular</h3>
+            <p data-i18n="activities.extra">I am not in any formal clubs yet. I spend my free time on sport and self-study. Joining a student tech community is part of my plan.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section reveal" data-section="projects" aria-labelledby="projects-title">
+        <p class="section__num">05</p>
+        <h2 id="projects-title" data-i18n="projects.title">Projects</h2>
+        <ul class="projects">
+          <li class="project">
+            <h3 data-i18n="projects.p1.name">This personal website</h3>
+            <p data-i18n="projects.p1.desc">A trilingual site built with plain HTML, CSS and JavaScript using an AI-assisted workflow (Claude Code), documented from requirements to deployment.</p>
+            <p class="project__tags">HTML · CSS · JavaScript · i18n</p>
+            <a class="link-arrow" href="https://github.com/sotass/tsis01-24B031712" target="_blank" rel="noopener noreferrer" data-i18n="projects.p1.link">View repository</a>
+          </li>
+          <li class="project">
+            <h3 data-i18n="projects.p2.name">GitHub profile</h3>
+            <p data-i18n="projects.p2.desc">My study work and experiments.</p>
+            <a class="link-arrow" href="https://github.com/sotass" target="_blank" rel="noopener noreferrer" data-i18n="projects.p2.link">Open profile</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="plans" class="section reveal" data-section="plans" aria-labelledby="plans-title">
+        <p class="section__num">06</p>
+        <h2 id="plans-title" data-i18n="plans.title">Plans</h2>
+        <ol class="track">
+          <li class="track__step">
+            <p class="track__when" data-i18n="plans.short.when">Now</p>
+            <p data-i18n="plans.short.text">Finish my Information Systems degree with solid fundamentals in algorithms, databases and web development.</p>
+          </li>
+          <li class="track__step">
+            <p class="track__when" data-i18n="plans.mid.when">Next</p>
+            <p data-i18n="plans.mid.text">Get a software engineering internship and build real projects in a team.</p>
+          </li>
+          <li class="track__step">
+            <p class="track__when" data-i18n="plans.long.when">Goal</p>
+            <p data-i18n="plans.long.text">Become a software engineer who builds reliable and useful products.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="section reveal" data-section="contact" aria-labelledby="contact-title">
+        <p class="section__num">07</p>
+        <h2 id="contact-title" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.intro">You can reach me on GitHub or through the form below.</p>
+        <ul class="socials">
+          <li><a href="https://github.com/sotass" target="_blank" rel="noopener noreferrer">GitHub: sotass</a></li>
+        </ul>
+
+        <form class="form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.message">Message</label>
+            <textarea id="f-msg" name="message" rows="5" maxlength="1000" required aria-describedby="f-msg-err"></textarea>
+            <p class="field__error" id="f-msg-err" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--primary" type="submit" data-i18n="form.submit">Send</button>
+          <p class="form__note muted" data-i18n="form.note">The form opens your email app. Nothing is stored on this website.</p>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="privacy" class="section reveal" data-section="privacy" aria-labelledby="privacy-title">
+        <p class="section__num">08</p>
+        <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.text">This website does not publish my phone number, address, grades or documents. It uses no cookies and no trackers. Only your language choice is stored in your browser (localStorage). The contact form does not send data to a server; it only opens your email app.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p><span data-i18n="name">Batzhan Alisher</span> · <span data-i18n="footer.built">Built with HTML, CSS and JavaScript</span> · 2026</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
