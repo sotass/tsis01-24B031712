@@ -1,0 +1,21 @@
+{
+  "student_id": "24B031712",
+  "full_name": "Alisher Batzhan",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://",
+  "repo_url": "https://github.com/sotass/tsis01-24B031712",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude Code",
+  "vibe_project_url": "https://github.com/sotass/tsis01-24B031712",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "The contact form cannot send email from the server (InfinityFree free plan blocks mail()); it opens the visitor's email app with a prefilled message.",
+    "The contact email address is visible in the page source and to anyone who uses the form.",
+    "Free InfinityFree hosting can be slow or briefly unavailable and shows a browser check on the first visit."
+  ]
+}
