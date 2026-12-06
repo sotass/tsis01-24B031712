@@ -8,7 +8,7 @@
 
 ## Links
 
-- Website: https://24b031712.freedev.app (to be confirmed after deployment, see [docs/06_deployment.md](docs/06_deployment.md))
+- Website: https://batzhan.nfy.fyi (see [docs/06_deployment.md](docs/06_deployment.md))
 - Repository: https://github.com/sotass/tsis01-24B031712
 - Release: tag `v1.0`
 
