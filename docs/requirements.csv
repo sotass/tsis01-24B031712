@@ -1,0 +1,47 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch the language between Kazakh, Russian and English from every main page using buttons marked data-testid lang-kk / lang-ru / lang-en",high,1
+FR-02,FR,,"Switching the language updates all visible text, the page title, meta description and the <html lang> attribute, and the choice is remembered in localStorage",high,1
+FR-03,FR,,"Home/intro section shows the student's name, a short introduction and the language selector",high,1
+FR-04,FR,,"Education section shows KBTU, the major and the previous high school",high,1
+FR-05,FR,,"Subjects section lists completed subjects with an accurate one-line description of each",high,1
+FR-06,FR,,"Activities section shows hobbies, achievements and extracurricular activities",medium,1
+FR-07,FR,,"Projects section shows evidence of skills (the GitHub profile), with external links only when they are safe to publish",medium,1
+FR-08,FR,,"Plans section shows future study and career plans",medium,1
+FR-09,FR,,"Contact section offers professional links and a contact form with client-side validation; validation messages are shown in the current language",high,2
+FR-10,FR,,"Privacy section contains a short privacy statement in all three languages",high,1
+FR-11,FR,,"A navigation menu links to every section; on small screens it collapses behind a button marked data-testid menu",high,1
+FR-12,FR,,"A custom 404 page in three languages is shown for unknown URLs and links back to the home page",low,2
+FR-13,FR,,"A separate Reading page lists books the student has read, with the author and a cover image (highlighted on hover or focus), and has the same language switcher",medium,2
+NFR-01,NFR,,"Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling at 375 px",high,1
+NFR-02,NFR,,"Usability: every section is reachable from the navigation in at most one click and the selected language persists across reloads",high,1
+NFR-03,NFR,,"Accessibility: semantic landmarks, alt text on every image, visible keyboard focus, skip link and WCAG AA colour contrast",high,2
+NFR-04,NFR,,"Privacy: no phone number, home address, grades, documents, private photos or third-party trackers are published",high,1
+NFR-05,NFR,,"Security: site and all assets load over HTTPS only, no secrets in the repository, form input is validated and length-limited",high,2
+NFR-06,NFR,,"Performance: no frameworks or build step; total page weight under 1 MB; Lighthouse mobile performance score at least 90",medium,2
+NFR-07,NFR,,"Maintainability: all translatable text lives in one translations file separate from markup and styles; README and AGENTS describe conventions",medium,1
+NFR-08,NFR,,"Compatibility: works in current Chrome, Firefox and Edge on desktop and Chrome or Safari on mobile",medium,2
+US-01,US,FR-01,"As a Kazakh-speaking visitor I want to read the whole site in Kazakh",high,1
+AC-01,AC,US-01,"Given any main page, When I press KK, Then all visible text is in Kazakh and <html lang> is kk",high,1
+AC-02,AC,US-01,"Given I selected KK, When I reload the page, Then the site is still in Kazakh",high,1
+US-02,US,FR-02,"As a Russian-speaking visitor I want to switch to Russian without losing my place",high,1
+AC-03,AC,US-02,"Given I am on the Education section, When I press RU, Then the text is Russian, <html lang> is ru and I stay on the same section",high,1
+AC-04,AC,US-02,"Given the language is EN, When I press RU, Then the browser tab title is also Russian",medium,1
+US-03,US,FR-04,"As a teacher I want to see where the student studies and studied",high,1
+AC-05,AC,US-03,"Given the home page, When I open Education from the menu, Then I see KBTU, the major and the high school",high,1
+US-04,US,FR-05,"As a recruiter I want to see what the student has learned and built",medium,1
+AC-06,AC,US-04,"Given the Subjects section, When I read it, Then each subject has a name and a short description",medium,1
+AC-07,AC,US-04,"Given the Projects section, When I click a project link, Then it opens over HTTPS in a new tab",medium,1
+US-05,US,FR-11,"As a phone user I want to navigate the site comfortably on a small screen",high,1
+AC-08,AC,US-05,"Given a 375 px wide screen, When the page loads, Then there is no horizontal scrolling",high,1
+AC-09,AC,US-05,"Given a 375 px wide screen, When I tap the menu button, Then the navigation opens and the language buttons are reachable",high,1
+US-06,US,FR-09,"As a visitor I want to contact the student without seeing private data",high,2
+AC-10,AC,US-06,"Given the contact form, When I submit it empty, Then I see validation messages in the current language and nothing is sent",high,2
+AC-11,AC,US-06,"Given the contact form filled correctly, When I submit it, Then my email client opens with the message prefilled",medium,2
+AC-12,AC,US-06,"Given the Privacy section, When I read it, Then it explains what is and is not published",high,1
+US-07,US,NFR-03,"As a keyboard or screen-reader user I want to use the site without a mouse",medium,2
+AC-13,AC,US-07,"Given the home page, When I press Tab, Then a skip link appears first and focus is visible on every control",medium,2
+AC-14,AC,US-07,"Given any image, When I inspect it, Then it has meaningful alt text",high,2
+US-08,US,FR-12,"As a visitor who typed a wrong URL I want to get back to the site",low,2
+AC-15,AC,US-08,"Given an unknown URL on the hosted site, When I open it, Then I see the custom 404 page with a link home",low,2
+US-09,US,FR-13,"As a visitor I want to see what books the student reads",medium,2
+AC-16,AC,US-09,"Given the home page, When I open Reading, Then I see the book titles, authors and covers, hovering a title highlights its cover, and I can switch language on that page",medium,2
