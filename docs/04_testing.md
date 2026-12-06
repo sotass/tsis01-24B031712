@@ -2,13 +2,13 @@
 
 All tests ran on **2026-12-06** against the hosted site **https://batzhan.nfy.fyi**. They were run by
 Claude Code in its built-in Chromium browser (desktop 1366×800 and mobile emulation 375×812), at the
-student's request. The full list is in [tests.csv](tests.csv) (22 tests, every AC-01 to AC-16 covered).
+student's request. The full list is in [tests.csv](tests.csv) (23 tests, every AC-01 to AC-16 covered).
 Screenshots are in [evidence/testing/](evidence/testing/).
 
 | Result | Count |
 | --- | --- |
-| pass | 21 (one borderline: T-21) |
-| fail → fixed | 1 (T-13; its re-check found D-06) |
+| PASS | 22 (one borderline: T-21) |
+| FAIL | 1 (T-13: the privacy text was wrong; fixed in D-03 and D-06, then re-tested as T-23, PASS) |
 | not run | 0 |
 
 ## Automated checks
