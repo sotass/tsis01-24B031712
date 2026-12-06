@@ -1,0 +1,25 @@
+%% Sequence diagram: switching the language
+sequenceDiagram
+    actor V as Visitor
+    participant B as Language button
+    participant M as main.js
+    participant D as I18N (i18n.js)
+    participant DOM as Page (DOM)
+    participant LS as localStorage
+
+    Note over M,LS: On page load
+    M->>LS: getItem("lang")
+    LS-->>M: "ru" or null
+    M->>D: read texts for lang (default "en")
+    M->>DOM: set html lang, replace every [data-i18n] text and [data-i18n-attr] attribute
+
+    V->>B: click RU (data-testid="lang-ru")
+    B->>M: click event (data-lang="ru")
+    M->>D: t(key) for every key
+    D-->>M: Russian strings (fallback: English)
+    M->>DOM: document.documentElement.lang = "ru"
+    M->>DOM: update texts, title, meta description, aria-labels
+    M->>DOM: aria-pressed=true on RU, false on others
+    M->>DOM: re-show form errors in Russian
+    M->>LS: setItem("lang", "ru")
+    Note over V,DOM: No reload, the scroll position stays the same

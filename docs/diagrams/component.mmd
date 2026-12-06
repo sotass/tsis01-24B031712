@@ -1,0 +1,38 @@
+%% Component diagram (static site, no server-side code)
+flowchart LR
+    subgraph Browser["Visitor's browser"]
+        subgraph Pages["HTML pages"]
+            IDX["index.html"]
+            RD["reading.html"]
+            NF["404.html"]
+        end
+        CSS["css/style.css<br/>layout, theme, responsive"]
+        I18N["js/i18n.js<br/>window.I18N {kk, ru, en}"]
+        BOOKS["js/books.js<br/>window.BOOKS []"]
+        subgraph MAIN["js/main.js"]
+            LANG["Language module<br/>applyLang / t()"]
+            MENU["Menu module"]
+            NAV["Active section highlight"]
+            REV["Scroll reveal"]
+            FORM["Contact form validation"]
+            RB["Reading list renderer"]
+        end
+        LS[("localStorage<br/>lang")]
+        MAILAPP["Email app (mailto:)"]
+    end
+    subgraph Host["InfinityFree (Apache, HTTPS)"]
+        HT[".htaccess<br/>HTTPS redirect, 404, headers"]
+        FILES["htdocs/ static files"]
+    end
+
+    Pages --> CSS
+    Pages --> I18N
+    Pages --> MAIN
+    RD --> BOOKS
+    LANG --> I18N
+    LANG <--> LS
+    FORM --> LANG
+    FORM --> MAILAPP
+    RB --> BOOKS
+    Host -- "HTTPS" --> Browser
+    HT --> FILES

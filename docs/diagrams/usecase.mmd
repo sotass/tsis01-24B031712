@@ -1,0 +1,28 @@
+%% Use-case diagram (Mermaid has no native UML use-case type, so a flowchart is used:
+%% stadium shapes are actors, rounded boxes are use cases)
+flowchart LR
+    Visitor(["Visitor<br/>(teacher, student, recruiter)"])
+    Student(["Student<br/>(site owner)"])
+    Host(["InfinityFree hosting"])
+
+    subgraph Site["Personal website"]
+        UC1("Read profile sections")
+        UC2("Switch language KK / RU / EN")
+        UC3("Navigate with menu<br/>(mobile and desktop)")
+        UC4("Open reading list")
+        UC5("Send a message via contact form")
+        UC6("Read privacy statement")
+        UC7("Update content and translations")
+        UC8("Deploy release")
+    end
+
+    Visitor --- UC1
+    Visitor --- UC2
+    Visitor --- UC3
+    Visitor --- UC4
+    Visitor --- UC5
+    Visitor --- UC6
+    UC5 -. "includes" .-> V("Validate input")
+    Student --- UC7
+    Student --- UC8
+    UC8 --- Host

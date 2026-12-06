@@ -1,0 +1,17 @@
+%% Sitemap of the website
+flowchart TD
+    Home["index.html<br/>main page"] --> Intro["#intro"]
+    Home --> Edu["#education"]
+    Home --> Subj["#subjects"]
+    Home --> Act["#activities"]
+    Home --> Proj["#projects"]
+    Home --> Plans["#plans"]
+    Home --> Contact["#contact<br/>form"]
+    Home --> Privacy["#privacy"]
+    Home --> Reading["reading.html<br/>titles + covers (hover)"]
+    Reading --> Home
+    NotFound["404.html<br/>any unknown URL"] --> Home
+    Act --> Reading
+    Proj --> GitHub(["github.com/sotass ↗"])
+    Edu --> KBTU(["kbtu.edu.kz ↗"])
+    Contact --> Mail(["visitor's email app<br/>mailto:"])
