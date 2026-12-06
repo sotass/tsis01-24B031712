@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title data-i18n="meta.titleReading">Reading | Alisher Batzhan</title>
+  <meta name="description" data-i18n-attr="content:reading.intro" content="Books I have read or am reading now.">
+  <meta name="theme-color" content="#0f0f0f">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar__row">
+      <a class="topbar__name" href="index.html" data-i18n="name">Alisher Batzhan</a>
+      <span class="topbar__role" data-i18n="role">Information Systems student</span>
+      <span class="topbar__loc" data-i18n="location">Almaty</span>
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" class="lang__btn" data-lang="kk" data-testid="lang-kk" aria-pressed="false" lang="kk" title="Қазақша">KK</button>
+        <button type="button" class="lang__btn" data-lang="ru" data-testid="lang-ru" aria-pressed="false" lang="ru" title="Русский">RU</button>
+        <button type="button" class="lang__btn" data-lang="en" data-testid="lang-en" aria-pressed="true" lang="en" title="English">EN</button>
+      </div>
+      <a class="close-link" href="index.html" aria-label="Back to the home page" data-i18n-attr="aria-label:reading.close">×</a>
+    </div>
+  </header>
+
+  <main id="main" class="page" tabindex="-1">
+    <section class="block" aria-labelledby="reading-title">
+      <h1 id="reading-title" class="label" data-i18n="nav.reading">Reading</h1>
+      <p class="about" data-i18n="reading.intro">Books I have read or am reading now. Each one changed how I think about work, habits or people.</p>
+      <div class="reading">
+        <ul class="books" id="books"></ul>
+        <div class="reading__covers">
+          <h2 class="label covers__label" data-i18n="reading.covers">Covers</h2>
+          <ul class="covers" id="covers"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__note"><a href="index.html" data-i18n="reading.close">Back to the home page</a></p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/books.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
